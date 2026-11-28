@@ -1,0 +1,22 @@
+.container {
+width: 800px;
+margin: 0  auto;
+}
+
+h1{
+    color:#4682B4
+}
+.button{
+    background-color: #0577f9;
+    color: white;
+    padding: 5px 3px;
+    margin: 15px 0px;
+    cursor: pointer;
+    border: 10px;
+}
+h2{
+    color: #233168;
+}
+img{
+    margin: 10px 30px;
+}
